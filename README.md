@@ -5,7 +5,7 @@
 Free ABC classification for Microsoft Dynamics 365 Business Central. Rank items by revenue, gross profit, cost of goods sold, usage value, GMROII or pick frequency, preview the result, and write the class to items and stockkeeping units. Optionally drive physical inventory counting periods from the class.
 
 - **Publisher:** GMSOFT LIMITED
-- **App ID:** `fed0d995-8c8d-4fda-bd16-e10d112171fb`
+- **App ID:** `d6a6edfd-8b0a-4a9b-8087-b486c9b2c507`
 - **Object range:** 73031425 to 73031454, prefix `GSO`
 - **Platform:** Business Central 29 and later, cloud
 - **Languages:** English, French, German, Greek, Italian, Spanish

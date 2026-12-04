@@ -1,6 +1,6 @@
 # Object IDs - moved on 4 Dec 2026
 
-All objects, table-extension fields and enum-extension values of **ABC Inventory Analysis** moved from `73033660-73033689` into **`73031425-73031454`**, a block in a Microsoft-assigned GMSOFT range (registry: `00-Portfolio/GMSOFT_Object_ID_Ranges.xlsx`, plan: `00-Portfolio/GMSOFT_Renumber_Plan_2026-12-04.xlsx`). The old range lies in 73032000-73034059, which Microsoft assigned to other partners. The app ID and version did not change in this step; a released version cannot be upgraded to these IDs.
+All objects, table-extension fields and enum-extension values of **ABC Inventory Analysis** moved from `73033660-73033689` into **`73031425-73031454`**, a block in a Microsoft-assigned GMSOFT range (registry: `00-Portfolio/GMSOFT_Object_ID_Ranges.xlsx`, plan: `00-Portfolio/GMSOFT_Renumber_Plan_2026-12-04.xlsx`). The old range lies in 73032000-73034059, which Microsoft assigned to other partners. Because released versions cannot be upgraded to these IDs, the app has a NEW app ID `d6a6edfd-8b0a-4a9b-8087-b486c9b2c507` (was `fed0d995-8c8d-4fda-bd16-e10d112171fb`); it does not upgrade the old app, so existing customers install it as a new app. AppSourceCop has no baseline until it is released.
 
 | Kind | Type / base table | Name | Object | Old ID | New ID |
 |---|---|---|---|---|---|

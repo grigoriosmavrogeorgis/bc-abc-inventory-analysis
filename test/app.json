@@ -6,7 +6,7 @@
   "brief": "Automated tests for ABC Inventory Analysis",
   "dependencies": [
     {
-      "id": "fed0d995-8c8d-4fda-bd16-e10d112171fb",
+      "id": "d6a6edfd-8b0a-4a9b-8087-b486c9b2c507",
       "name": "ABC Inventory Analysis",
       "publisher": "GMSOFT LIMITED",
       "version": "1.29.3.0"
