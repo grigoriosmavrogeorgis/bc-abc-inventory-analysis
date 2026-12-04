@@ -2,7 +2,7 @@ namespace GMSoft.ABCInventoryAnalysis;
 
 using Microsoft.Inventory.Item;
 
-pageextension 73033670 "GSO Item Card Ext." extends "Item Card"
+pageextension 73031425 "GSO Item Card Ext." extends "Item Card"
 {
     layout
     {
