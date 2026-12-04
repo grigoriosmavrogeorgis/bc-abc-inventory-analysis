@@ -1,6 +1,6 @@
 namespace GMSoft.ABCInventoryAnalysis;
 
-enum 73033670 "GSO ABC Class"
+enum 73031425 "GSO ABC Class"
 {
     Extensible = false;
     Caption = 'ABC Class';
