@@ -1,6 +1,6 @@
 namespace GMSoft.ABCInventoryAnalysis;
 
-page 73033672 "GSO ABC Count Policy Subform"
+page 73569777 "GSO ABC Count Policy Subform"
 {
     ContextSensitiveHelpPage = 'counting-policies';
     Caption = 'ABC Counting Policy Lines';

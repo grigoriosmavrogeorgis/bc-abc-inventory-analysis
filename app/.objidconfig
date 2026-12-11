@@ -1,0 +1,9 @@
+{
+    "idRanges": [
+        {
+            "from": 73569775,
+            "to": 73569800,
+            "description": "ABC Inventory Analysis 2.0.0.0 (new app ID, 11 Dec 2026)"
+        }
+    ]
+}

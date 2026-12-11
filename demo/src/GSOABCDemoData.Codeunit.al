@@ -9,7 +9,7 @@ using Microsoft.Inventory.Counting.Journal;
 /// Revenue run so the worksheet, history and reports have data. Only fills in what is empty; existing
 /// setup, mappings and history are never overwritten.
 /// </summary>
-codeunit 60000 "GSO ABC Demo Data"
+codeunit 60010 "GSO ABC Demo Data"
 {
     Access = Public;
 

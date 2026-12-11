@@ -6,7 +6,7 @@ namespace GMSoft.ABCInventoryAnalysis.Demo;
 /// company without items) cannot stop the installation. Codeunit.Run is not allowed here because
 /// the install trigger already holds a write transaction.
 /// </summary>
-codeunit 60001 "GSO ABC Demo Install"
+codeunit 60011 "GSO ABC Demo Install"
 {
     Subtype = Install;
     Access = Internal;

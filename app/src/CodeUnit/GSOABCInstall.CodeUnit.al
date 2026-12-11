@@ -2,7 +2,7 @@ namespace GMSoft.ABCInventoryAnalysis;
 
 using System.Upgrade;
 
-codeunit 73033671 "GSO ABC Install"
+codeunit 73569776 "GSO ABC Install"
 {
     Subtype = Install;
 

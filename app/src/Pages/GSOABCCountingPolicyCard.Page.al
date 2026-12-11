@@ -1,6 +1,6 @@
 namespace GMSoft.ABCInventoryAnalysis;
 
-page 73033673 "GSO ABC Counting Policy Card"
+page 73569778 "GSO ABC Counting Policy Card"
 {
     ContextSensitiveHelpPage = 'counting-policies';
     Caption = 'ABC Inventory - Counting Policy';
