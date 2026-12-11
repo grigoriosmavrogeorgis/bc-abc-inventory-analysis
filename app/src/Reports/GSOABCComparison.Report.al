@@ -2,7 +2,7 @@ namespace GMSoft.ABCInventoryAnalysis;
 
 using Microsoft.Inventory.Item;
 
-report 73031429 "GSO ABC Comparison"
+report 73569779 "GSO ABC Comparison"
 {
     Caption = 'ABC Multi-Model Comparison';
     UsageCategory = ReportsAndAnalysis;

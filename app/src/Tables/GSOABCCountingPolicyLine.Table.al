@@ -2,7 +2,7 @@ namespace GMSoft.ABCInventoryAnalysis;
 
 using Microsoft.Inventory.Counting.Journal;
 
-table 73031427 "GSO ABC Counting Policy Line"
+table 73569777 "GSO ABC Counting Policy Line"
 {
     Caption = 'Counting Policy Line';
     Description = 'Specifies counting period assignments for each ABC class and model combination within a counting policy';

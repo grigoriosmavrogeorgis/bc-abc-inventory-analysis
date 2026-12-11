@@ -1,6 +1,6 @@
 namespace GMSoft.ABCInventoryAnalysis;
 
-permissionset 73031426 "GSO ABC USER"
+permissionset 73569776 "GSO ABC USER"
 {
     Assignable = true;
     Caption = 'ABC Inventory - User';

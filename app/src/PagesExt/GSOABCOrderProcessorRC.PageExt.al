@@ -2,7 +2,7 @@ namespace GMSoft.ABCInventoryAnalysis;
 
 using Microsoft.Sales.RoleCenters;
 
-pageextension 73031430 "GSO ABC Order Processor RC" extends "Order Processor Role Center"
+pageextension 73569780 "GSO ABC Order Processor RC" extends "Order Processor Role Center"
 {
     actions
     {

@@ -2,7 +2,7 @@ namespace GMSoft.ABCInventoryAnalysis;
 
 using System.IO;
 
-page 73031434 "GSO ABC History Card"
+page 73569784 "GSO ABC History Card"
 {
     ContextSensitiveHelpPage = 'history';
     Caption = 'ABC History';

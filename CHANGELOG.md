@@ -1,11 +1,13 @@
 # Changelog
 
+## 2.0.0.0
+
+Submitted to AppSource as a new app with app ID `c1ba7c02-6004-4c06-88e9-2a484e3d9eea` (1.29.x: `fed0d995-8c8d-4fda-bd16-e10d112171fb`), so it installs side by side with 1.29.x and does not upgrade it. Every object and table-extension field moved into 73569775-73569800 (old-to-new list: app/OBJECT-IDS.md). Same functionality as 1.29.3.0. Demo and test apps are 2.0.0.0 too.
+
 ## 1.29.3.0
 
 
-New app ID (4 Dec 2026): ABC Inventory Analysis d6a6edfd-8b0a-4a9b-8087-b486c9b2c507 (was fed0d995-8c8d-4fda-bd16-e10d112171fb). Released versions cannot be upgraded to the object IDs of the move into the GMSOFT Microsoft range, so the app is a new app; AppSourceCop has no baseline until it is released.
 Object IDs (4 Dec 2026): every object, table-extension field and enum-extension value moved from 73033660-73033689 into 73031425-73031454, a block in a Microsoft-assigned GMSOFT range (the old range belongs to other partners). Old-to-new list: app/OBJECT-IDS.md. Earlier entries give the IDs as they were then.
-
 First release of **ABC Inventory Analysis** as a free app, replacing the paid ABC Inventory Optimizer listing. New app ID, so it installs side by side with the old app and does not migrate its data.
 
 ### Added

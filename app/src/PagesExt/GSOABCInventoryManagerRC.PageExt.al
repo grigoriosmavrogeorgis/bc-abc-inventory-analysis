@@ -2,7 +2,7 @@ namespace GMSoft.ABCInventoryAnalysis;
 
 using Microsoft.Warehouse.RoleCenters;
 
-pageextension 73031427 "GSO ABC Inventory Manager RC" extends "Whse. Basic Role Center"
+pageextension 73569777 "GSO ABC Inventory Manager RC" extends "Whse. Basic Role Center"
 {
     actions
     {

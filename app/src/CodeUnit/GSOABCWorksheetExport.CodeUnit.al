@@ -2,7 +2,7 @@ namespace GMSoft.ABCInventoryAnalysis;
 
 using System.IO;
 
-codeunit 73031430 "GSO ABC Worksheet Export"
+codeunit 73569780 "GSO ABC Worksheet Export"
 {
     var
         BookNameLbl: Label 'ABC Preview';

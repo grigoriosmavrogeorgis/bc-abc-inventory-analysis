@@ -1,6 +1,6 @@
 namespace GMSoft.ABCInventoryAnalysis;
 
-page 73031432 "GSO ABC History"
+page 73569782 "GSO ABC History"
 {
     ContextSensitiveHelpPage = 'history';
     Caption = 'ABC History';

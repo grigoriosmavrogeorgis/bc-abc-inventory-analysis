@@ -2,7 +2,7 @@ namespace GMSoft.ABCInventoryAnalysis;
 
 using System.Threading;
 
-codeunit 73031427 "GSO ABC Job Queue Helper"
+codeunit 73569777 "GSO ABC Job Queue Helper"
 {
     var
         JobDescriptionLbl: Label 'ABC Inventory Analysis - Recalculation';

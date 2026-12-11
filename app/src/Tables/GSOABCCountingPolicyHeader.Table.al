@@ -1,6 +1,6 @@
 namespace GMSoft.ABCInventoryAnalysis;
 
-table 73031426 "GSO ABC Counting Policy Header"
+table 73569776 "GSO ABC Counting Policy Header"
 {
     Caption = 'ABC Counting Policy';
     Description = 'Defines counting policy templates that map ABC classifications to physical inventory counting frequencies';

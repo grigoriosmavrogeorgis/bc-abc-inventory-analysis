@@ -2,7 +2,7 @@ namespace GMSoft.ABCInventoryAnalysis;
 
 using System.Upgrade;
 
-codeunit 73031432 "GSO ABC Upgrade"
+codeunit 73569782 "GSO ABC Upgrade"
 {
     Subtype = Upgrade;
 

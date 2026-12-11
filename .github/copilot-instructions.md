@@ -1,12 +1,12 @@
 # ABC Inventory Analysis - AI coding guide
 
-Business Central AL extension (app ID `d6a6edfd-8b0a-4a9b-8087-b486c9b2c507`, publisher GMSOFT LIMITED). Object range 73031425 to 73031454, mandatory prefix `GSO ` on object names and `GSO ` on extension fields. Platform 27, runtime 16, target Cloud. Free app: no licence or entitlement code anywhere.
+Business Central AL extension (app ID `c1ba7c02-6004-4c06-88e9-2a484e3d9eea`, publisher GMSOFT LIMITED). Object range 73569775 to 73569800, mandatory prefix `GSO ` on object names and `GSO ` on extension fields. Platform 27, runtime 16, target Cloud. Free app: no licence or entitlement code anywhere.
 
 ## Architecture
 
-- **Setup** `GSO ABC Analysis Setup` (table 73031425): one record with key `SETUP`. Per-model A %, B % and period in days for six models, plus Zero Consumption as D, Exclude Non-Inventory, counting policy flags.
+- **Setup** `GSO ABC Analysis Setup` (table 73569775): one record with key `SETUP`. Per-model A %, B % and period in days for six models, plus Zero Consumption as D, Exclude Non-Inventory, counting policy flags.
 - **Models** enum `GSO ABC Model`: Revenue, Gross Profit, COGS, Usage Value, GMROII, Pick Frequency. **Classes** enum `GSO ABC Class`: Unknown, A, B, C, D. Both are `Extensible = false` because the code has a case branch per value.
-- **Engine** codeunit `GSO ABC Analysis Mgt.` (73031429). Public surface:
+- **Engine** codeunit `GSO ABC Analysis Mgt.` (73569779). Public surface:
   - `CalculatePreview(Model, StartDate, EndDate, var TempPreview)` ranks items into the temporary `GSO ABC Preview Line` buffer.
   - `ApplyPreview(var TempPreview, Model, StartDate, EndDate): Integer` writes classes to Item and Stockkeeping Unit, writes `GSO ABC History Header/Line`, optionally sets counting period codes. Honours `GSO Manual Override`.
   - `CalcItemValue(Model, StartDate, EndDate, ItemNo): Decimal` is the single value calculation. Reports call it; do not duplicate it.
@@ -15,7 +15,7 @@ Business Central AL extension (app ID `d6a6edfd-8b0a-4a9b-8087-b486c9b2c507`, pu
   - `EnsureSetup`, `GetSetup` (no insert), `EnsurePolicyExists`.
 - **Worksheet** page `GSO ABC Worksheet` (temporary source) with `GSO ABC Worksheet Params` dialog, `GSO ABC Stats Part` factbox fed by codeunit `GSO ABC Worksheet Stats`, Excel export by `GSO ABC Worksheet Export`.
 - **Automation** codeunit `GSO ABC Analysis Job` is the job queue target; `GSO ABC Job Queue Helper` creates the entry. There is deliberately no posting event subscriber.
-- **Reports** 73031425 to 73031430, RDLC layouts in `app/src/Reports/Layouts`. Dataset column names are referenced by the layouts; renaming a column requires editing the RDL.
+- **Reports** 73569775 to 73569780, RDLC layouts in `app/src/Reports/Layouts`. Dataset column names are referenced by the layouts; renaming a column requires editing the RDL.
 - **Permission sets** `GSO ABC ADMIN` and `GSO ABC USER`. Add every new object to both.
 
 ## Conventions

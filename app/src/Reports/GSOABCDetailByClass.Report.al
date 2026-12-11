@@ -2,7 +2,7 @@ namespace GMSoft.ABCInventoryAnalysis;
 
 using Microsoft.Inventory.Item;
 
-report 73031430 "GSO ABC Detail by Class"
+report 73569780 "GSO ABC Detail by Class"
 {
     Caption = 'ABC Detail by Class Report';
     UsageCategory = ReportsAndAnalysis;

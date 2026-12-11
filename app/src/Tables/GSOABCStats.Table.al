@@ -1,6 +1,6 @@
 namespace GMSoft.ABCInventoryAnalysis;
 
-table 73031431 "GSO ABC Stats"
+table 73569781 "GSO ABC Stats"
 {
     Caption = 'ABC Stats';
     Description = 'Temporary table for calculating and displaying statistical summaries of ABC classification distribution';

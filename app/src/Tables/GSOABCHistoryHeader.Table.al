@@ -1,6 +1,6 @@
 namespace GMSoft.ABCInventoryAnalysis;
 
-table 73031429 "GSO ABC History Header"
+table 73569779 "GSO ABC History Header"
 {
     Caption = 'ABC History';
     Description = 'Records historical ABC analysis runs with summary information including date range, model, and totals';

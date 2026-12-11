@@ -1,6 +1,6 @@
 namespace GMSoft.ABCInventoryAnalysis;
 
-codeunit 73031431 "GSO ABC Worksheet Stats"
+codeunit 73569781 "GSO ABC Worksheet Stats"
 {
     procedure BuildStats(var TempPreview: Record "GSO ABC Preview Line" temporary; var TempStats: Record "GSO ABC Stats" temporary)
     var

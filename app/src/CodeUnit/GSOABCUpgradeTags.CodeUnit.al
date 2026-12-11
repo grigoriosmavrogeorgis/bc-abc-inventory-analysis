@@ -2,7 +2,7 @@ namespace GMSoft.ABCInventoryAnalysis;
 
 using System.Upgrade;
 
-codeunit 73031433 "GSO ABC Upgrade Tags"
+codeunit 73569783 "GSO ABC Upgrade Tags"
 {
     Access = Internal;
     InherentPermissions = X;

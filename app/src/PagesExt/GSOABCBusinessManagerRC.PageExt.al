@@ -2,7 +2,7 @@ namespace GMSoft.ABCInventoryAnalysis;
 
 using Microsoft.Finance.RoleCenters;
 
-pageextension 73031429 "GSO ABC Business Manager RC" extends "Business Manager Role Center"
+pageextension 73569779 "GSO ABC Business Manager RC" extends "Business Manager Role Center"
 {
     actions
     {
