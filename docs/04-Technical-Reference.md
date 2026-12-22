@@ -15,7 +15,7 @@ For developers, partners and integrators. It describes the app as built from the
 |---|---|
 | App ID | `c1ba7c02-6004-4c06-88e9-2a484e3d9eea` (1.29.x: `fed0d995-8c8d-4fda-bd16-e10d112171fb`) |
 | Name | ABC Inventory Analysis |
-| Publisher | GMSOFT LIMITED |
+| Publisher | GMSOFT Limited |
 | Version | 2.0.0.0 |
 | Platform / Application | 29.0.0.0 |
 | Runtime | 18.0 |

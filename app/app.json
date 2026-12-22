@@ -1,8 +1,8 @@
 {
   "id": "c1ba7c02-6004-4c06-88e9-2a484e3d9eea",
   "name": "ABC Inventory Analysis",
-  "publisher": "GMSOFT LIMITED",
-  "version": "2.0.0.0",
+  "publisher": "GMSOFT Limited",
+  "version": "2.0.0.1",
   "brief": "ABC classification of items by revenue, profit, cost, usage, GMROII or pick frequency",
   "description": "Rank items with six ABC models, preview the result in a worksheet, and write the class to items and stockkeeping units. Drive physical inventory counting periods from the class. Free, no item limit.",
   "privacyStatement": "https://gmsoftdynamics.com/privacy-statement-eu/",
