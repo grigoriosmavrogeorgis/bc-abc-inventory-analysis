@@ -1,6 +1,6 @@
 # ABC Inventory Analysis - AI coding guide
 
-Business Central AL extension (app ID `c1ba7c02-6004-4c06-88e9-2a484e3d9eea`, publisher GMSOFT LIMITED). Object range 73569775 to 73569800, mandatory prefix `GSO ` on object names and `GSO ` on extension fields. Platform 27, runtime 16, target Cloud. Free app: no licence or entitlement code anywhere.
+Business Central AL extension (app ID `c1ba7c02-6004-4c06-88e9-2a484e3d9eea`, publisher GMSOFT Limited). Object range 73569775 to 73569800, mandatory prefix `GSO ` on object names and `GSO ` on extension fields. Platform 27, runtime 16, target Cloud. Free app: no licence or entitlement code anywhere.
 
 ## Architecture
 
