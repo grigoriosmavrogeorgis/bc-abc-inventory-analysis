@@ -2,6 +2,7 @@ namespace GMSoft.ABCInventoryAnalysis.Demo;
 
 using GMSoft.ABCInventoryAnalysis;
 using Microsoft.Inventory.Counting.Journal;
+using System.Environment;
 
 /// <summary>
 /// Prepares a demo company for ABC Inventory Analysis: setup with class D and counting codes switched on,
@@ -15,6 +16,7 @@ codeunit 60010 "GSO ABC Demo Data"
 
     var
         Mgt: Codeunit "GSO ABC Analysis Mgt.";
+        NotDemoCompanyErr: Label 'The demo data writes counting codes to items and SKUs. It can only run in an evaluation company or a sandbox environment, not in a production company.';
         MonthlyTok: Label 'ABC-M', Locked = true;
         QuarterlyTok: Label 'ABC-Q', Locked = true;
         YearlyTok: Label 'ABC-Y', Locked = true;
@@ -26,12 +28,26 @@ codeunit 60010 "GSO ABC Demo Data"
     var
         Setup: Record "GSO ABC Analysis Setup";
     begin
+        CheckDemoAllowed();
         PrepareSetup(Setup);
         CreateCountingPeriod(MonthlyTok, MonthlyLbl, 12);
         CreateCountingPeriod(QuarterlyTok, QuarterlyLbl, 4);
         CreateCountingPeriod(YearlyTok, YearlyLbl, 1);
         MapCountingPolicy(Setup);
         RunFirstRevenueAnalysis();
+    end;
+
+    local procedure CheckDemoAllowed()
+    var
+        Company: Record Company;
+        EnvironmentInformation: Codeunit "Environment Information";
+    begin
+        if EnvironmentInformation.IsSandbox() then
+            exit;
+        if Company.Get(CompanyName()) then
+            if Company."Evaluation Company" then
+                exit;
+        Error(NotDemoCompanyErr);
     end;
 
     local procedure PrepareSetup(var Setup: Record "GSO ABC Analysis Setup")
