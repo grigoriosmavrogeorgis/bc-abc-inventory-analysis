@@ -72,7 +72,7 @@ Run in a sandbox with posted sales, consumption and purchase entries (for exampl
 | # | Step | Expected result | Result |
 |---|---|---|---|
 | 1 | Install the app | Installation succeeds; no error in any company | |
-| 2 | Open **ABC Analysis Setup** | Page opens; Enabled, Class Zero Consumption as D and Exclude Non-Inventory Items are on; every model has A 80, B 95, 365 days; Counting Policy Code is DEFAULT | |
+| 2 | Open **ABC Inventory Analysis Setup** | Page opens; Enabled, Class Zero Consumption as D and Exclude Non-Inventory Items are on; every model has A 80, B 95, 365 days; Counting Policy Code is DEFAULT | |
 | 3 | Open **ABC Counting Policies** | Policy DEFAULT exists with 24 lines (6 models x A, B, C, D), counting periods empty | |
 | 4 | Set Revenue A to 96 | Error: the A threshold must not be higher than the B threshold | |
 | 5 | Change Revenue A to 70 and choose **Reset Thresholds to Defaults** | Message that all thresholds were reset; Revenue A is 80 again | |

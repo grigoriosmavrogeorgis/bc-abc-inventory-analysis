@@ -16,7 +16,7 @@ pageextension 73569780 "GSO ABC Order Processor RC" extends "Order Processor Rol
                 action("GSO ABC Worksheet")
                 {
                     ApplicationArea = All;
-                    Caption = 'ABC Inventory - Worksheet';
+                    Caption = 'ABC Inventory Worksheet';
                     ToolTip = 'Calculate and preview ABC classifications.';
                     RunObject = page "GSO ABC Worksheet";
                     Image = Worksheet;
@@ -25,7 +25,7 @@ pageextension 73569780 "GSO ABC Order Processor RC" extends "Order Processor Rol
                 action("GSO ABC Setup")
                 {
                     ApplicationArea = All;
-                    Caption = 'ABC Inventory - Setup';
+                    Caption = 'ABC Inventory Analysis Setup';
                     ToolTip = 'Configure ABC analysis parameters and thresholds.';
                     RunObject = page "GSO ABC Analysis Setup";
                     Image = Setup;

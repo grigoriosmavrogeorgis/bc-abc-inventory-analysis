@@ -7,7 +7,7 @@ page 73569779 "GSO ABC Worksheet"
     SourceTableTemporary = true;
     SourceTableView = sorting(Value) order(descending);
     ContextSensitiveHelpPage = 'worksheet';
-    Caption = 'ABC Inventory - Worksheet';
+    Caption = 'ABC Inventory Worksheet';
     ApplicationArea = All;
     UsageCategory = Tasks;
     Editable = false;

@@ -41,9 +41,9 @@ Users also need standard Business Central permissions that the app does not gran
 
 Assign the sets in **Users** or through a security group.
 
-## 4. ABC Analysis Setup
+## 4. ABC Inventory Analysis Setup
 
-Open **ABC Analysis Setup** (Tell Me). The page creates the record on first open for a user who can write to it.
+Open **ABC Inventory Analysis Setup** (Tell Me). The page creates the record on first open for a user who can write to it.
 
 ### 4.1 General
 
@@ -85,7 +85,7 @@ Each of the six model groups has three fields:
 
 | Action | Use |
 |---|---|
-| ABC Worksheet | Opens the worksheet. |
+| ABC Inventory Worksheet | Opens the worksheet. |
 | ABC History | Opens the history list. |
 | Counting Policy | Opens the card of the selected policy; shows "Select a Counting Policy Code first." if the field is blank. |
 | ABC Analysis Report | Prints the ranked list for a model and period. |
