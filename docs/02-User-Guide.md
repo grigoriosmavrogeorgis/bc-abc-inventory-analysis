@@ -28,9 +28,9 @@ Use **Tell Me** (Alt+Q) to search for:
 
 | Search for | Opens |
 |---|---|
-| ABC Inventory - Worksheet | The worksheet |
+| ABC Inventory Worksheet | The worksheet |
 | ABC History | Applied runs |
-| ABC Analysis Setup | Thresholds, periods, counting policy, job queue |
+| ABC Inventory Analysis Setup | Thresholds, periods, counting policy, job queue |
 | ABC Counting Policies | Counting policies |
 | the report names (section 6) | The reports |
 
@@ -51,7 +51,7 @@ The result of GMROII is zero for an item with no stock or a zero unit cost. Pick
 
 ## 4. Calculating and applying classes
 
-1. Open **ABC Inventory - Worksheet**.
+1. Open **ABC Inventory Worksheet**.
 2. Choose **Calculate...**. In the dialog pick the **ABC Model**. The **Start Date** and **End Date** are filled from the period set for that model (work date back by the number of days in setup); change them if you want another period. The start date must not be after the end date.
 3. The worksheet lists every item with its **Value**, **Value %**, **Cum. %** and **Class**, highest value first. The **Statistics** factbox shows the item count, amount and shares per class. The group **Last Calculation** shows the model and dates of the current preview.
 4. Choose **Export to Excel** to take the preview and statistics to a workbook.

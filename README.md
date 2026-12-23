@@ -27,8 +27,8 @@ Free ABC classification for Microsoft Dynamics 365 Business Central. Rank items 
 ## Quick start
 
 1. Install the app and assign the permission set **ABC Inventory - Administrator** to yourself.
-2. Open **ABC Analysis Setup** and check the thresholds. The defaults are A up to 80 %, B up to 95 %, 365 days.
-3. Open the **ABC Worksheet**, choose **Calculate**, pick a model and confirm the dates.
+2. Open **ABC Inventory Analysis Setup** and check the thresholds. The defaults are A up to 80 %, B up to 95 %, 365 days.
+3. Open the **ABC Inventory Worksheet**, choose **Calculate**, pick a model and confirm the dates.
 4. Review the preview and the statistics factbox, then choose **Apply to Items/SKUs**.
 5. To keep classes current, choose **Create/Enable Job Queue** in setup.
 

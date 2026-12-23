@@ -3,7 +3,7 @@ namespace GMSoft.ABCInventoryAnalysis;
 page 73569778 "GSO ABC Counting Policy Card"
 {
     ContextSensitiveHelpPage = 'counting-policies';
-    Caption = 'ABC Inventory - Counting Policy';
+    Caption = 'ABC Counting Policy';
     PageType = Card;
     SourceTable = "GSO ABC Counting Policy Header";
     ApplicationArea = All;

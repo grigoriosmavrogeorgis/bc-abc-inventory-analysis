@@ -35,7 +35,7 @@ The demo app creates no items, customers or entries of its own: it uses the data
 
 Prepare the same state by hand:
 
-1. Open **ABC Analysis Setup**. Switch on **Update Phys. Invt. Counting Codes** and **Update SKU Counting Codes**.
+1. Open **ABC Inventory Analysis Setup**. Switch on **Update Phys. Invt. Counting Codes** and **Update SKU Counting Codes**.
 2. Open **Phys. Invt. Counting Periods** and create three periods, for example MONTHLY (12 counts a year), QUARTERLY (4) and YEARLY (1).
 3. In setup choose **Counting Policy** and enter the periods per class on the Revenue lines: A monthly, B quarterly, C and D yearly.
 4. Do the first run of the demo script (steps 2 to 4) before the audience arrives.
@@ -50,8 +50,8 @@ Prepare the same state by hand:
 
 | # | Show | Steps | Message to the audience |
 |---|---|---|---|
-| 1 | Setup | Open **ABC Analysis Setup**. Show the six model groups: A 80 %, B 95 %, 365 days each, and the counting policy group. | One page controls all six models. |
-| 2 | Calculate | Open **ABC Inventory - Worksheet**, choose **Calculate...**, model **Revenue**, accept the dates. | The period comes from setup; you can change it per run. |
+| 1 | Setup | Open **ABC Inventory Analysis Setup**. Show the six model groups: A 80 %, B 95 %, 365 days each, and the counting policy group. | One page controls all six models. |
+| 2 | Calculate | Open **ABC Inventory Worksheet**, choose **Calculate...**, model **Revenue**, accept the dates. | The period comes from setup; you can change it per run. |
 | 3 | Read the preview | Show the lines: Value, Value %, Cum. %, Class, and the **Statistics** factbox. Point out that a few items make most of the value. | Class A is a small share of items and most of the value. |
 | 4 | Export | Choose **Export to Excel**: the Preview and Statistics sheets. | Take it to Excel for review. Nothing is written yet. |
 | 5 | Compare models | **Calculate...** again with **Gross Profit**, then **Pick Frequency**. | Different models give different A items. A cheap item picked all day is A for picks and C for revenue. |

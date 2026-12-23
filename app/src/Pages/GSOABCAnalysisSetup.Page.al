@@ -3,7 +3,7 @@ namespace GMSoft.ABCInventoryAnalysis;
 page 73569775 "GSO ABC Analysis Setup"
 {
     ContextSensitiveHelpPage = 'setup';
-    Caption = 'ABC Analysis Setup';
+    Caption = 'ABC Inventory Analysis Setup';
     PageType = Card;
     ApplicationArea = All;
     UsageCategory = Administration;
@@ -270,7 +270,7 @@ page 73569775 "GSO ABC Analysis Setup"
         {
             action(OpenWorksheet)
             {
-                Caption = 'ABC Worksheet';
+                Caption = 'ABC Inventory Worksheet';
                 Image = Worksheet;
                 ApplicationArea = All;
                 ToolTip = 'Open the worksheet to calculate and preview classes before applying them.';

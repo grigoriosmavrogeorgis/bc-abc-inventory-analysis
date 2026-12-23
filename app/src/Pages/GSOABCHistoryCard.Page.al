@@ -5,7 +5,7 @@ using System.IO;
 page 73569784 "GSO ABC History Card"
 {
     ContextSensitiveHelpPage = 'history';
-    Caption = 'ABC History';
+    Caption = 'ABC History Entry';
     PageType = Card;
     SourceTable = "GSO ABC History Header";
     ApplicationArea = All;

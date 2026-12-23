@@ -562,8 +562,8 @@
           <note from="Xliff Generator" annotates="general" priority="3">Codeunit GSO ABC Worksheet Export - NamedType ValuePctLbl</note>
         </trans-unit>
         <trans-unit id="Page 297272394 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
-          <source>ABC Analysis Setup</source>
-          <target state="translated">Paramètres analyse ABC</target>
+          <source>ABC Inventory Analysis Setup</source>
+          <target state="translated">Paramètres analyse de stock ABC</target>
           <note from="Developer" annotates="general" priority="2"></note>
           <note from="Xliff Generator" annotates="general" priority="3">Page GSO ABC Analysis Setup - Property Caption</note>
         </trans-unit>
@@ -952,8 +952,8 @@
           <note from="Xliff Generator" annotates="general" priority="3">Page GSO ABC Analysis Setup - Action OpenWorksheet - Property ToolTip</note>
         </trans-unit>
         <trans-unit id="Page 297272394 - Action 3746883742 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
-          <source>ABC Worksheet</source>
-          <target state="translated">Feuille ABC</target>
+          <source>ABC Inventory Worksheet</source>
+          <target state="translated">Feuille de stock ABC</target>
           <note from="Developer" annotates="general" priority="2"></note>
           <note from="Xliff Generator" annotates="general" priority="3">Page GSO ABC Analysis Setup - Action OpenWorksheet - Property Caption</note>
         </trans-unit>
@@ -988,8 +988,8 @@
           <note from="Xliff Generator" annotates="general" priority="3">Page GSO ABC Count Policy Subform - Control Model - Property ToolTip</note>
         </trans-unit>
         <trans-unit id="Page 2820755544 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
-          <source>ABC Inventory - Counting Policy</source>
-          <target state="translated">Stock ABC - Politique de comptage</target>
+          <source>ABC Counting Policy</source>
+          <target state="translated">Politique de comptage ABC</target>
           <note from="Developer" annotates="general" priority="2"></note>
           <note from="Xliff Generator" annotates="general" priority="3">Page GSO ABC Counting Policy Card - Property Caption</note>
         </trans-unit>
@@ -1090,8 +1090,8 @@
           <note from="Xliff Generator" annotates="general" priority="3">Page GSO ABC History - Action OpenCard - Property Caption</note>
         </trans-unit>
         <trans-unit id="Page 816783103 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
-          <source>ABC History</source>
-          <target state="translated">Historique ABC</target>
+          <source>ABC History Entry</source>
+          <target state="translated">Écriture d'historique ABC</target>
           <note from="Developer" annotates="general" priority="2"></note>
           <note from="Xliff Generator" annotates="general" priority="3">Page GSO ABC History Card - Property Caption</note>
         </trans-unit>
@@ -1372,8 +1372,8 @@
           <note from="Xliff Generator" annotates="general" priority="3">Page GSO ABC Stats Part - Control Item Count - Property ToolTip</note>
         </trans-unit>
         <trans-unit id="Page 443133983 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
-          <source>ABC Inventory - Worksheet</source>
-          <target state="translated">Stock ABC - Feuille</target>
+          <source>ABC Inventory Worksheet</source>
+          <target state="translated">Feuille de stock ABC</target>
           <note from="Developer" annotates="general" priority="2"></note>
           <note from="Xliff Generator" annotates="general" priority="3">Page GSO ABC Worksheet - Property Caption</note>
         </trans-unit>
@@ -2080,8 +2080,8 @@
           <note from="Xliff Generator" annotates="general" priority="3">PageExtension GSO ABC Business Manager RC - Action GSO ABC Setup - Property ToolTip</note>
         </trans-unit>
         <trans-unit id="PageExtension 228612401 - Action 3573212376 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 2458191494">
-          <source>ABC Inventory - Setup</source>
-          <target state="translated">Stock ABC - Paramètres</target>
+          <source>ABC Inventory Analysis Setup</source>
+          <target state="translated">Paramètres analyse de stock ABC</target>
           <note from="Developer" annotates="general" priority="2"></note>
           <note from="Xliff Generator" annotates="general" priority="3">PageExtension GSO ABC Business Manager RC - Action GSO ABC Setup - Property Caption</note>
         </trans-unit>
@@ -2092,8 +2092,8 @@
           <note from="Xliff Generator" annotates="general" priority="3">PageExtension GSO ABC Business Manager RC - Action GSO ABC Worksheet - Property ToolTip</note>
         </trans-unit>
         <trans-unit id="PageExtension 228612401 - Action 443133983 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 2458191494">
-          <source>ABC Inventory - Worksheet</source>
-          <target state="translated">Stock ABC - Feuille</target>
+          <source>ABC Inventory Worksheet</source>
+          <target state="translated">Feuille de stock ABC</target>
           <note from="Developer" annotates="general" priority="2"></note>
           <note from="Xliff Generator" annotates="general" priority="3">PageExtension GSO ABC Business Manager RC - Action GSO ABC Worksheet - Property Caption</note>
         </trans-unit>
@@ -2212,8 +2212,8 @@
           <note from="Xliff Generator" annotates="general" priority="3">PageExtension GSO ABC Inventory Manager RC - Action GSO ABC Setup - Property ToolTip</note>
         </trans-unit>
         <trans-unit id="PageExtension 924688069 - Action 3573212376 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 3738778758">
-          <source>ABC Inventory - Setup</source>
-          <target state="translated">Stock ABC - Paramètres</target>
+          <source>ABC Inventory Analysis Setup</source>
+          <target state="translated">Paramètres analyse de stock ABC</target>
           <note from="Developer" annotates="general" priority="2"></note>
           <note from="Xliff Generator" annotates="general" priority="3">PageExtension GSO ABC Inventory Manager RC - Action GSO ABC Setup - Property Caption</note>
         </trans-unit>
@@ -2224,8 +2224,8 @@
           <note from="Xliff Generator" annotates="general" priority="3">PageExtension GSO ABC Inventory Manager RC - Action GSO ABC Worksheet - Property ToolTip</note>
         </trans-unit>
         <trans-unit id="PageExtension 924688069 - Action 443133983 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 3738778758">
-          <source>ABC Inventory - Worksheet</source>
-          <target state="translated">Stock ABC - Feuille</target>
+          <source>ABC Inventory Worksheet</source>
+          <target state="translated">Feuille de stock ABC</target>
           <note from="Developer" annotates="general" priority="2"></note>
           <note from="Xliff Generator" annotates="general" priority="3">PageExtension GSO ABC Inventory Manager RC - Action GSO ABC Worksheet - Property Caption</note>
         </trans-unit>
@@ -2332,8 +2332,8 @@
           <note from="Xliff Generator" annotates="general" priority="3">PageExtension GSO ABC Order Processor RC - Action GSO ABC Setup - Property ToolTip</note>
         </trans-unit>
         <trans-unit id="PageExtension 2009010134 - Action 3573212376 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 2747922353">
-          <source>ABC Inventory - Setup</source>
-          <target state="translated">Stock ABC - Paramètres</target>
+          <source>ABC Inventory Analysis Setup</source>
+          <target state="translated">Paramètres analyse de stock ABC</target>
           <note from="Developer" annotates="general" priority="2"></note>
           <note from="Xliff Generator" annotates="general" priority="3">PageExtension GSO ABC Order Processor RC - Action GSO ABC Setup - Property Caption</note>
         </trans-unit>
@@ -2344,8 +2344,8 @@
           <note from="Xliff Generator" annotates="general" priority="3">PageExtension GSO ABC Order Processor RC - Action GSO ABC Worksheet - Property ToolTip</note>
         </trans-unit>
         <trans-unit id="PageExtension 2009010134 - Action 443133983 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 2747922353">
-          <source>ABC Inventory - Worksheet</source>
-          <target state="translated">Stock ABC - Feuille</target>
+          <source>ABC Inventory Worksheet</source>
+          <target state="translated">Feuille de stock ABC</target>
           <note from="Developer" annotates="general" priority="2"></note>
           <note from="Xliff Generator" annotates="general" priority="3">PageExtension GSO ABC Order Processor RC - Action GSO ABC Worksheet - Property Caption</note>
         </trans-unit>
