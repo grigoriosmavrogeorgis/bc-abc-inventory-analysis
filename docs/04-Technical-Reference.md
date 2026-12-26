@@ -28,7 +28,7 @@ For developers, partners and integrators. It describes the app as built from the
 | Dependencies | None |
 | Resource exposure | Debugging, source download and source in symbols not allowed |
 | Supported countries | 72 (`AppSourceCop.json`) |
-| Licence | MIT (repository); no licence checks in code |
+| Licence | All rights reserved, see LICENSE; no licence checks in code |
 
 Companion apps in the same repository:
 
