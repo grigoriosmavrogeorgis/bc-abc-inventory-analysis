@@ -142,7 +142,7 @@ Future updates of 2.0.0.0 run the upgrade codeunit per company: it creates the s
 | A user cannot delete history | The User permission set has no delete right on history. |
 | Permission error when calculating | The user lacks read rights on item ledger entries or value entries. Add a standard inventory permission set. |
 | Error "The A threshold ... must not be higher than the B threshold ..." | Raise B before A, or lower A. |
-| Translations missing | Supported languages: en-US, en-GB, de-DE, fr-FR, es-ES, it-IT, el-GR. Other languages show English. |
+| Translations missing | Supported languages: en-US, en-GB, de-DE, fr-FR, es-ES, it-IT, el-GR, nl-NL. Other languages show English. |
 
 ## 10. Support
 

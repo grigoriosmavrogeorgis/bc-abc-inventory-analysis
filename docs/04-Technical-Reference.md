@@ -24,7 +24,7 @@ For developers, partners and integrators. It describes the app as built from the
 | Object IDs | 73569775-73569800 (uses 73569775-73569788) |
 | Affix | `GSO ` (mandatory prefix in `AppSourceCop.json`) |
 | Features | `NoImplicitWith`, `TranslationFile` |
-| Locales | en-US (source), en-GB, de-DE, el-GR, es-ES, fr-FR, it-IT |
+| Locales | en-US (source), en-GB, de-DE, el-GR, es-ES, fr-FR, it-IT, nl-NL |
 | Dependencies | None |
 | Resource exposure | Debugging, source download and source in symbols not allowed |
 | Supported countries | 72 (`AppSourceCop.json`) |

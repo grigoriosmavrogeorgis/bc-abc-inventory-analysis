@@ -14,7 +14,7 @@ date: "2026-12-14"
 | Price | Free, no item limit, no plans |
 | Platform | Microsoft Dynamics 365 Business Central online, version 29.0 (2026 release wave 2) or later |
 | Dependencies | None |
-| Languages | English (US, UK), German, French, Spanish, Italian, Greek |
+| Languages | English (US, UK), German, French, Spanish, Italian, Greek, Dutch |
 
 ABC Inventory Analysis ranks your items by value and sorts them into classes A, B and C (and D for items without activity). You choose one of six models, look at a preview in a worksheet, and only then write the classes to the items and stockkeeping units. The classes can drive physical inventory counting: class A items are counted more often than class C items.
 
