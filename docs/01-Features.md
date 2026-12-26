@@ -83,7 +83,7 @@ Every applied run is stored with its model, period, user, time, total amount, an
 - Two permission sets: Administrator and User.
 - No licence checks and no entitlements: the app is free.
 - Telemetry goes to the publisher's Application Insights and holds counts, model names and versions only. It holds no item numbers, amounts or user names.
-- Open source: MIT licence (see the app repository).
+- Free to use under the GMSOFT End-User Licence Agreement (https://gmsoftdynamics.com/eula/). Not open source.
 
 ## 9. Licensing
 

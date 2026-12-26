@@ -56,4 +56,4 @@ See the support page at https://gmsoftdynamics.com/apps/free/abc-inventory-analy
 
 ## Licence
 
-MIT. See [LICENSE](LICENSE). Copyright (c) 2025-2026 GMSOFT Limited.
+Copyright (c) 2025-2026 GMSOFT LIMITED. All rights reserved. The source is public to read, but it is not open source. See [LICENSE](LICENSE). The app itself is free to use under the [End-User Licence Agreement](https://gmsoftdynamics.com/eula/).
