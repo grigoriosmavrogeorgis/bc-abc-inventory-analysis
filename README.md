@@ -8,7 +8,7 @@ Free ABC classification for Microsoft Dynamics 365 Business Central. Rank items 
 - **App ID:** `c1ba7c02-6004-4c06-88e9-2a484e3d9eea`
 - **Object range:** 73569775 to 73569800, prefix `GSO`
 - **Platform:** Business Central 29 and later, cloud
-- **Languages:** English, French, German, Greek, Italian, Spanish
+- **Languages:** English, French, German, Greek, Italian, Spanish, Dutch
 - **Help:** https://gmsoftdynamics.com/apps/free/abc-inventory-analysis/docs/
 
 ## Features
@@ -40,7 +40,7 @@ The help pages are published at https://gmsoftdynamics.com/apps/free/abc-invento
 app/app.json                 App manifest
 app/src/                     AL source (tables, pages, codeunits, reports, permission sets)
 app/src/Reports/Layouts/     RDLC layouts
-Translations/            de-DE, el-GR, es-ES, fr-FR and it-IT translation files (the .g.xlf is generated)
+Translations/            de-DE, el-GR, es-ES, fr-FR, it-IT and nl-NL translation files (the .g.xlf is generated)
 docs/                    Source of the user help published on gmsoftdynamics.com
 APPSOURCE-LISTING.md     Marketing copy for the AppSource offer
 CHANGELOG.md             Release notes
